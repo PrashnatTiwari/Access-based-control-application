@@ -1,0 +1,19 @@
+.navbar-container {
+  background-color: #121a2b;
+}
+
+#navbar-heading {
+  color: palevioletred;
+  font-weight: bold;
+}
+
+#navbar-links {
+  color: #768392;
+  font-weight: bold;
+}
+
+#logoutButton {
+  background-color: black;
+  border: 1px solid palevioletred;
+  color: palevioletred;
+}

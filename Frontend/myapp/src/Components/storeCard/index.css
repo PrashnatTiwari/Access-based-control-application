@@ -1,0 +1,29 @@
+.store-card-container {
+  height: 27vh;
+  width: 22vw;
+  box-shadow: 2px 2px 10px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 5px;
+  padding-left: 10px;
+  margin-left: 10px;
+  cursor: pointer;
+  background-color: #1d2737;
+  color: white;
+  padding-top: 10px;
+}
+
+.store-card-container:hover {
+  transform: translateY(-10px);
+}
+
+.card-heading {
+  color: goldenrod;
+  font-weight: bold;
+}
+
+.card-address {
+  color: #768392;
+}
+
+.card-rating {
+  color: rgb(11, 211, 11);
+}

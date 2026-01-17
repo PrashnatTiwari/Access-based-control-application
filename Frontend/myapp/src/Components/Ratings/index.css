@@ -1,0 +1,49 @@
+.ratings-main-container {
+  height: 100vh;
+  width: 100vw;
+  background-color: #1b2535;
+}
+
+.ratings-data-main-container {
+  width: 100vw;
+  height: 100vh;
+  background-color: #1b2535;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.rating-headings {
+  color: yellow;
+  font-size: 25px;
+}
+
+.search-input {
+  width: 95vw;
+  margin-top: 20px;
+  padding-left: 10px;
+}
+
+.rating-list-container {
+  width: 95vw;
+  padding-left: 10px;
+  padding-right: 10px;
+  margin-top: 20px;
+  padding: 10px;
+  border-radius: 10px;
+  background-color: #1d2737;
+  box-shadow: 2px 2px 10px 10px rgba(0, 0, 0, 0.1);
+  color: white;
+}
+
+.rating-column-container {
+  width: 92vw;
+  height: 5vh;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-left: 15px;
+  padding-right: 15px;
+}

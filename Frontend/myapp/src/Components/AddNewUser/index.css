@@ -1,0 +1,55 @@
+.new-store-main-container {
+  height: 100vh;
+  width: 100vw;
+}
+.new-store-data-containers {
+  width: 100vw;
+  height: 120%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #1b2535;
+}
+
+.new-store-heading {
+  color: rgb(11, 211, 11);
+  font-size: 30px;
+  font-weight: bold;
+}
+.store-input {
+  color: white;
+  background-color: #2a3444;
+}
+
+.store-form-container {
+  font-weight: bold;
+  width: 50vw;
+  height: 78vh;
+  background-color: #1d2737;
+  box-shadow: 2px 2px 10px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 5px;
+  color: white;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.form {
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.create-store-button {
+  background-color: black;
+  border: 1px solid rgb(11, 211, 11);
+  color: rgb(11, 211, 11);
+}
+
+.reset-store-button {
+  background-color: black;
+  border: 1px solid rgb(11, 211, 11);
+  color: rgb(11, 211, 11);
+  width: 100px;
+  margin-left: 10px;
+}
+ 

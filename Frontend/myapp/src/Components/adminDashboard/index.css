@@ -1,0 +1,97 @@
+.owner-dashboard-main-container {
+  height: 100vh;
+  width: 100vw;
+  background-color: #1b2535;
+}
+
+.owner-data-container {
+  height: 100vh;
+  width: 100vw;
+  padding-top: 50px;
+  display: flex;
+  flex-direction: column;
+  color: white;
+  justify-content: flex-start;
+  background-color: #1b2535;
+}
+
+.owner-heading {
+  font-size: 22px;
+  margin-left: 20px;
+  margin-bottom: 20px;
+  color: rgb(11, 211, 11);
+  font-weight: bold;
+}
+.total-paragraph {
+  font-size: 20px;
+  margin-left: 10px;
+}
+.total-user {
+  color: rgb(11, 211, 11);
+}
+.total-stores {
+  color: rgb(12, 12, 252);
+}
+.total-ratings {
+  color: yellow;
+}
+.card-flex-container {
+  display: flex;
+  width: 90vw;
+  height: 30vh;
+}
+
+.owner-dasboard-card-container {
+  height: 25vh;
+  width: 22vw;
+  box-shadow: 2px 2px 10px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 5px;
+  padding-left: 10px;
+  margin-left: 20px;
+  cursor: pointer;
+  padding: 10px;
+}
+
+.search-containers {
+  width: 90vw;
+  margin-left: 20px;
+  margin-bottom: 20px;
+}
+.searches {
+  width: 90vw;
+  padding-left: 10px;
+}
+.owner-dasboard-card-container:hover {
+  transform: translateY(-10px);
+}
+
+.list-own-store-main-container {
+  width: 90vw;
+  border-radius: 10px;
+  box-shadow: 2px 2px 10px 10px rgba(0, 0, 0, 0.1);
+  margin-left: 20px;
+  padding: 10px;
+}
+
+.store-list-column-container {
+  width: 90vw;
+  display: flex;
+  justify-content: space-around;
+}
+.user-list-column-container {
+  width: 90vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.list-store {
+  width: 88vw;
+  height: 5vh;
+  border-radius: 5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding-left: 10px;
+  padding-right: 100px;
+}

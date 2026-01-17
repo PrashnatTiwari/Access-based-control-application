@@ -1,0 +1,10 @@
+.rating-column-container{
+    list-style-type: none;
+
+}
+
+.store-column {
+  width: 10vw;
+  height: 5vh;
+  margin-left: 30px;
+}
